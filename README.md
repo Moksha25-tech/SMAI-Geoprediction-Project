@@ -119,6 +119,3 @@ Ensure label consistency for augmentations that affect angle.
 3. **Training Scripts**: Training loop with mixed precision (optional), logging (TensorBoard/W\&B), checkpointing
 4. **Evaluation Scripts**: Compute metrics, produce plots, aggregate cross‐validation results
 5. **Hyperparameter Tuning**: Grid-search or Bayesian methods (learning rate, dropout, embedding dim)
-
-![github](https://github.com/prakhar479/SMAI-Geoprediction-Project)
-![models](https://1drv.ms/f/c/f88f6002b41bfe05/Ej2OPIgxq-VFjWhWXJxzpaoBmMvubU_mfhs1QdqDQgCeng?e=CKR5lN)
